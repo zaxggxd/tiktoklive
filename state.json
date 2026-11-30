@@ -39,6 +39,10 @@
     },
     "mondaywisetrade": {
       "live": false
+    },
+    "user3207510551321": {
+      "live": true,
+      "start_time": 1796014609.2505157
     }
   },
   "telegram_offset": 802096989,
