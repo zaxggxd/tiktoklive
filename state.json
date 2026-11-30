@@ -47,6 +47,9 @@
     "h.nebula": {
       "live": true,
       "start_time": 1796015124.0073607
+    },
+    "thanaphat.04.08.2003": {
+      "live": false
     }
   },
   "telegram_offset": 802096989,
