@@ -49,7 +49,8 @@
       "start_time": 1796015124.0073607
     },
     "thanaphat.04.08.2003": {
-      "live": false
+      "live": true,
+      "start_time": 1796214923.717664
     }
   },
   "telegram_offset": 802096989,
